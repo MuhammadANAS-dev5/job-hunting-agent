@@ -1,11 +1,11 @@
-# My profile (sample: replace with your own)
+# My Profile
 
-This repo is public, so do not put your phone number, email or home address here.
-
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Name: Muhammad Anas
+- City: Peshawar, Pakistan
+- Looking for: Entry-level Software Engineering and AI-related opportunities
+- Education: BS Software Engineering student
+- Skills: C++, Python (beginner level, if applicable), Object-Oriented Programming, Data Structures and  Algorithms, Python, SQL, Git, basic FastAPI
+- Interests: Artificial Intelligence, Generative AI, Agentic AI and Software Engineering
+- Projects: Manzil AI - An AI-powered career navigation platform (in development)
+- Experience: Academic and personal project experience
 - Languages: Urdu, English
