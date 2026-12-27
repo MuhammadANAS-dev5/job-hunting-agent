@@ -54,8 +54,6 @@ Paste `agent.py` into any AI assistant and ask:
 2. "What happens if a tool raises an error?"
 3. "Why is there a `max_steps` limit?"
 
-## Your Week 1 assignment
-
 Make your own copy, clone it, run it with `uv`, then **change one thing**: put your own skills in `profile.md`, or change the rules in `agent.py`.
 Commit and push it, then submit your repo link in the classroom.
 
